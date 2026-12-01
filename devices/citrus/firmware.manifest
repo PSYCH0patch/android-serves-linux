@@ -1,0 +1,19 @@
+# firmware.manifest — proprietary blobs citrus needs
+# extracted at build time from USER-PROVIDED stock firmware (never committed)
+# format: <name>  source=<super:vendor.img:firmware/ | linux-firmware:ubuntu>
+a610_zap.b00         source=super:vendor.img:firmware/   # Adreno 610 GPU
+a610_zap.b01         source=super:vendor.img:firmware/
+a610_zap.b02         source=super:vendor.img:firmware/
+a610_zap.elf         source=super:vendor.img:firmware/
+a610_zap.mdt         source=super:vendor.img:firmware/
+a630_sqe.fw          source=super:vendor.img:firmware/   # GPU SQE
+focaltech_ts_fw.bin  source=super:vendor.img:firmware/   # touch FocalTech
+focaltech_ts_fw_TRULY.bin source=super:vendor.img:firmware/
+ipa_fws.b00          source=super:vendor.img:firmware/   # IPA accelerator
+ipa_fws.b01          source=super:vendor.img:firmware/
+ipa_fws.b02          source=super:vendor.img:firmware/
+ipa_fws.b03          source=super:vendor.img:firmware/
+ipa_fws.b04          source=super:vendor.img:firmware/
+ipa_fws.elf          source=super:vendor.img:firmware/
+ipa_fws.mdt          source=super:vendor.img:firmware/
+ath10k-wcn3990       source=linux-firmware:ubuntu        # WiFi firmware (distro pkg)

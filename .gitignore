@@ -1,0 +1,9 @@
+*.img
+*.tgz
+*.bin
+*.ko
+*.elf
+*.mdt
+*.dtb
+build/
+artifacts/
